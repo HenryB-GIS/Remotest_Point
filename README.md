@@ -1,4 +1,10 @@
-# Remotest Point
+# Remotest Point: a statewide search in Styria
+
+**A reproducible spatial analysis of distance to roads — and how road definitions change the answer.**
+
+[Portfolio overview](https://henryb-gis.github.io/) · [Road definitions](#what-counts-as-a-road) · [Reproduce the search](#reproduce-the-statewide-search) · [Sensitivity analysis](#what-happens-if-only-one-track-changes) · [Verification and limits](#what-the-checks-establish)
+
+This is an AI-assisted project. The code, saved results and numerical checks are public; real-world road conditions and driveability are not established by the calculation.
 
 [Open the interactive Styria map](https://henryb-gis.github.io/Remotest_Point/) to compare three definitions of a forestry road and see the route-independent straight-line measurement for each winner.
 
