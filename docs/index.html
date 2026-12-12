@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183c34">
   <meta name="description" content="A statewide search for the Styrian point farthest from a road. Explore the winning locations under three forestry-road definitions.">
-  <title>Styria · Remotest Point</title>
+  <title>Where in Styria is farthest from a road? | Henry Briscoe</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="styria-data.js"></script>
   <script defer src="map.js"></script>
@@ -14,9 +14,9 @@
   <header><div class="mast"><a class="brand" href="./"><span class="mark" aria-hidden="true">◎</span> Remotest Point</a>
     <nav><a href="#method">Method</a><a href="https://github.com/HenryB-GIS/Remotest_Point">GitHub ↗</a></nav></div></header>
   <main>
-    <p class="region">Austria <span>/</span> Styria</p>
-    <h1>How far can you get from a road?</h1>
-    <p class="intro">In Styria, the answer leads into the Totes Gebirge. Explore how the distance changes when rough forestry tracks count as roads.</p>
+    <p class="region"><a href="https://henryb-gis.github.io/" aria-label="Portfolio of Henry Briscoe">Portfolio</a> <span>/</span> Austria <span>/</span> Styria</p>
+    <h1>Where in Styria is farthest from a road?</h1>
+    <p class="intro">The most remote point lies in the Totes Gebirge. Change which forestry tracks count as roads to see how the location and straight-line distance shift.</p>
     <section class="atlas" aria-label="Interactive Styrian results">
       <aside>
         <h2>Distance to the nearest road</h2>
@@ -61,11 +61,11 @@
     <noscript><p>Interactive layers need JavaScript. The default result and coordinates are printed above. All three results are in the linked repository.</p></noscript>
     <section class="notes" id="method">
       <div><h2>When does the winner move?</h2><p>Ungraded tracks leave the winner in place. Counting all eligible rough tracks moves it 336 m. Counting just the grade-4 track shown in orange under C moves the winner 11.4 km into a different part of the Totes Gebirge, 4.613 km from a road.</p><a href="https://github.com/HenryB-GIS/Remotest_Point#what-happens-if-only-one-track-changes">Explore the single-track test ↗</a></div>
-      <div><h2>How we found it</h2><p>We searched 16,333 km² of Styrian land, counting roads across the border. Each rule ran independently and bounded the best possible distance to within one metre. Only then did we compare the published pin, 214 m from our default winner.</p><a href="https://www.landesentwicklung.steiermark.at/cms/dokumente/12702993_141979497/c3213ffa/Miteinander%20im%20Dialog%202024_MayerWeissenbeck.pdf">Land Steiermark benchmark ↗</a></div>
+      <div><h2>How the search works</h2><p>The search covers 16,333 km² of Styrian land and includes roads across the border. Each rule runs independently and bounds the maximum distance to within one metre. A separate comparison put the published benchmark 214 m from the default result.</p><a href="https://www.landesentwicklung.steiermark.at/cms/dokumente/12702993_141979497/c3213ffa/Miteinander%20im%20Dialog%202024_MayerWeissenbeck.pdf">Land Steiermark benchmark ↗</a></div>
       <div><h2>What counts as a road?</h2><p>The model asks where a forestry pickup could drive in snow-free conditions. Private roads and gated tracks can count. OSM smoothness takes priority over track grade. The distance measures a straight line. The terrain and the legal access needed to reach the pin are separate questions.</p></div>
     </section>
     <footer><span>Roads © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · 1 Nov 2026<br>Boundary © <a href="https://www.bev.gv.at/">BEV</a> · 1 Apr 2026</span>
-      <a href="https://github.com/HenryB-GIS/Remotest_Point#reproduce-the-statewide-search">Data, code &amp; reproducibility ↗</a></footer>
+      <span>Henry Briscoe · AI-assisted analysis<br><a href="https://github.com/HenryB-GIS/Remotest_Point#reproduce-the-statewide-search">Data, code &amp; reproducibility ↗</a></span></footer>
   </main>
 </body>
 </html>
